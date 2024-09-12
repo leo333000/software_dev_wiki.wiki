@@ -9,4 +9,4 @@ This wiki will not target code, but rather the philosophy of writting "good code
 
 In this wiki, we will explore these topics and much more. Through introspective essays, personal experience write-ups and at least a bit of code, I will detail the stepping stones of my career as a programmer.
 
-## Table of Contents
+## About the Author
