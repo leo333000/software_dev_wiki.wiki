@@ -1,0 +1,19 @@
+# Useful Computer Science Links
+These links point to high level information in the field of computer science. These can range from AI blogs to good coding practices, from python tutorials to design philosophies of niche programming languages. The key word here is QUANTITY, anything that has been useful or intrigued me in the past. Nonetheless, QUALITY, which to me is shown through high level information neatly explained, will also be essential here.
+
+## Algorithmic & Programming Paradigms
+### Machine learning
+* Physics-informed Machine Learning YouTube channel - Steve Brunton: https://www.youtube.com/@Eigensteve
+
+## Programming Languages
+### Python 
+#### Packages
+* Numpy - Fast array computation framework for python : https://numpy.org/
+* Tensorflow - Machine learning framework for python (C++/java..): https://www.tensorflow.org/
+* PySR - High Performance Symbolic Regression for python: https://astroautomata.com/PySR/ - https://github.com/MilesCranmer/PySR
+* Librosa - Python package for audio analysis: https://librosa.org/doc/latest/index.html
+* Dask - Parallel computing and lazy loading compatible with Numpy and Pandas: https://www.dask.org/
+* Xarray - Powerful array-labeling tool in the Numpy, Dask and Pandas eco-system: https://docs.xarray.dev/en/stable/
+
+## Other
+
