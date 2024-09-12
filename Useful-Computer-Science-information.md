@@ -4,6 +4,7 @@ These links point to high level information in the field of computer science. Th
 ## Algorithmic & Programming Paradigms
 ### Machine learning
 * Physics-informed Machine Learning YouTube channel - Steve Brunton: https://www.youtube.com/@Eigensteve
+* Hugging Face - ML social platform for sharing/trying ML projects: https://huggingface.co/
 
 ## Programming Languages
 ### Python 
