@@ -18,6 +18,6 @@ These links point to high level information in the field of computer science. Th
 
 ## Projects
 ### Machine learning
-* fish - Easy to implement International text-to-speech: https://huggingface.co/fishaudio/fish-speech-1.4
+* Fish - Easy to implement International text-to-speech: https://huggingface.co/fishaudio/fish-speech-1.4
 ## Other
 
