@@ -5,6 +5,7 @@ These links point to high level information in the field of computer science. Th
 ### Machine learning
 * Physics-informed Machine Learning YouTube channel - Steve Brunton: https://www.youtube.com/@Eigensteve
 * Hugging Face - ML social platform for sharing/trying ML projects: https://huggingface.co/
+* Uni of Illinois - Deep learning theory notes: https://mjt.cs.illinois.edu/dlt/
 
 ## Programming Languages
 ### Python 
