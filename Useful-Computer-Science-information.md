@@ -20,5 +20,8 @@ These links point to high level information in the field of computer science. Th
 ## Projects
 ### Machine learning
 * Fish - Easy to implement International text-to-speech: https://huggingface.co/fishaudio/fish-speech-1.4
+### Evolutionary Algorithm projects
+* SynPlant - evolutionary algorithm applied to a musical synthesiser: https://soniccharge.com/synplant
+* Natural Selection by Dillon Bastan - Ableton Live (music software) plugin that applies an Evolutionary Algorithm to parameters: https://dillonbastan.com/store/maxforlive/index.php?product=natural-selection-bundle
 ## Other
 
