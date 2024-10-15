@@ -5,6 +5,7 @@ These links point to high level information in the field of computer science. Th
 ### Physics-informed Machine Learning
 * Physics-informed Machine Learning YouTube channel - Steve Brunton: https://www.youtube.com/@Eigensteve
 ### Neural Networks
+* Neural Network used for classification example: https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.00044&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false
 * Hugging Face - ML social platform for sharing/trying ML projects: https://huggingface.co/
 ### Machine Learning
 * Uni of Illinois - Deep learning theory notes: https://mjt.cs.illinois.edu/dlt/
