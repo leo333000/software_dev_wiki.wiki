@@ -2,9 +2,11 @@
 These links point to high level information in the field of computer science. These can range from AI blogs to good coding practices, from python tutorials to design philosophies of niche programming languages. The key word here is QUANTITY, anything that has been useful or intrigued me in the past. Nonetheless, QUALITY, which to me is shown through high level information neatly explained, will also be essential here.
 
 ## Algorithmic & Programming Paradigms
-### Machine learning
+### Physics-informed Machine Learning
 * Physics-informed Machine Learning YouTube channel - Steve Brunton: https://www.youtube.com/@Eigensteve
+### Neural Networks
 * Hugging Face - ML social platform for sharing/trying ML projects: https://huggingface.co/
+### Machine Learning
 * Uni of Illinois - Deep learning theory notes: https://mjt.cs.illinois.edu/dlt/
 
 ## Programming Languages
