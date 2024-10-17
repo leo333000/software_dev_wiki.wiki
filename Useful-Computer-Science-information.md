@@ -20,6 +20,9 @@ These links point to high level information in the field of computer science. Th
 * Dask - Parallel computing and lazy loading compatible with Numpy and Pandas: https://www.dask.org/
 * Xarray - Powerful array-labeling tool in the Numpy, Dask and Pandas eco-system: https://docs.xarray.dev/en/stable/
 
+#### Coding Practices
+* Typehinting cheatsheet: https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html
+
 ## Projects
 ### Machine learning
 * Fish - Easy to implement International text-to-speech: https://huggingface.co/fishaudio/fish-speech-1.4
