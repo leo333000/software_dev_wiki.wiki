@@ -31,3 +31,20 @@ These links point to high level information in the field of computer science. Th
 * Natural Selection by Dillon Bastan - Ableton Live (music software) plugin that applies an Evolutionary Algorithm to parameters: https://dillonbastan.com/store/maxforlive/index.php?product=natural-selection-bundle
 ## Other
 
+
+# Non-Coding Links
+
+## Blogs
+* Joel's blog (old Microsoft Employee): https://www.joelonsoftware.com/
+* Hermiene's blog: https://hermiene.net/
+
+## Essays
+* Why Nerds are Unpopular - Paul Graham: https://paulgraham.com/nerds.html
+
+## Short Stories
+### Sci-fi
+* There Will Come Soft Rains - Ray Bradbury: https://www.btboces.org/Downloads/7_There%20Will%20Come%20Soft%20Rains%20by%20Ray%20Bradbury.pdf
+* Tower of Babylon - Ted Chiang: https://catdir.loc.gov/catdir/enhancements/fy0707/2001059658-s.html
+* The Last Question - Isaac Asimov: https://users.ece.cmu.edu/~gamvrosi/thelastq.html
+* I Have No Mouth and I Must Scream - Harlan Ellison
+* The Egg - Andy Weir: https://www.galactanet.com/oneoff/theegg_mod.html
