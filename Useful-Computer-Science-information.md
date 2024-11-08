@@ -37,6 +37,7 @@ These links point to high level information in the field of computer science. Th
 ## Blogs
 * Joel's blog (old Microsoft Employee): https://www.joelonsoftware.com/
 * Hermiene's blog: https://hermiene.net/
+* Paul Graham's blog: https://paulgraham.com/articles.html
 
 ## Essays
 * Why Nerds are Unpopular - Paul Graham: https://paulgraham.com/nerds.html
