@@ -1,5 +1,3 @@
-
-# Glossary of git commands
 Basic commands, such as `git add` `git commit -m`.., will not be covered in this documents, as they are used so often and become muscle memory. Meanwhile, the less frequently used, git commands that often satisfy a niche should be written in this glossary, and saved for future use.
 
 ## Tagging
