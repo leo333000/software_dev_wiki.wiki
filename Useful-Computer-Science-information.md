@@ -26,6 +26,8 @@ These links point to high level information in the field of computer science. Th
 ## Projects
 ### Machine learning
 * Fish - Easy to implement International text-to-speech: https://huggingface.co/fishaudio/fish-speech-1.4
+* The most extensive ML cheat sheet (pdf): https://project.inria.fr/quidiasante/files/2021/06/deep_learning_cheatsheet.pdf
+* The most extensive ML cheat sheet (tree-structure website): https://stanford.edu/~shervine/l/fr/
 ### Evolutionary Algorithm projects
 * SynPlant - evolutionary algorithm applied to a musical synthesiser: https://soniccharge.com/synplant
 * Natural Selection by Dillon Bastan - Ableton Live (music software) plugin that applies an Evolutionary Algorithm to parameters: https://dillonbastan.com/store/maxforlive/index.php?product=natural-selection-bundle
