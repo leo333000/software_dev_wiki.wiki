@@ -9,4 +9,7 @@ This wiki will not target code, but rather the philosophy of writting "good code
 
 In this wiki, we will explore these topics and much more. Through introspective essays, personal experience write-ups and at least a bit of code, I will detail the stepping stones of my career as a programmer.
 
+New pages will be added as I advance through my career. If there are pages missing, or some important topics are overlooked, I will get to those eventually.
+
 ## About the Author
+At the time of making this, I am a 23 year old computer programmer working on satellite processors, in the south of France. In 2023, I graduated with a master's in Data Science and AI, where I worked on an end of year project applying evolutionary algorithms to music synthesis.
