@@ -23,6 +23,9 @@ These links point to high level information in the field of computer science. Th
 #### Coding Practices
 * Typehinting cheatsheet: https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html
 
+#### Tools
+* UnitTest.mock - for forcing outputs of functions in tests: https://docs.python.org/3/library/unittest.mock.html
+
 ## Projects
 ### Machine learning
 * Fish - Easy to implement International text-to-speech: https://huggingface.co/fishaudio/fish-speech-1.4
@@ -37,7 +40,7 @@ These links point to high level information in the field of computer science. Th
 # Non-Coding Links
 
 ## Blogs
-* Joel's blog (old Microsoft Employee): https://www.joelonsoftware.com/
+* Joel's blog (old Microsoft Employee - Lead of Excel): https://www.joelonsoftware.com/
 * Hermiene's blog: https://hermiene.net/
 * Paul Graham's blog: https://paulgraham.com/articles.html
 
