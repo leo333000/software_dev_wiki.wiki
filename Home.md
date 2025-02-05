@@ -7,6 +7,6 @@ This wiki will not target code, but rather the philosophy of writting "good code
 * simple: chunks of code are short and concise. Simple implementations are favoured.
 * easy to test: functions are deterministic. Side-effects are minimal
 
-In this wiki, we will explore these topics and much more. Through introspective essays, personal experience write-ups and at least a bit of code, I will detail the stepping stones of my career as a programmer.
+In this wiki, we will explore these topics and much more. Through introspective essays, personal experience write-ups and scripts saved for later, I will detail the stepping stones of my career as a programmer.
 
 New pages will be added as I advance through my career. If there are pages missing, or some important topics are overlooked, I will get to those eventually.
