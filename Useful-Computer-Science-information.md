@@ -34,7 +34,8 @@ These links point to high level information in the field of computer science. Th
 ### Evolutionary Algorithm projects
 * SynPlant - evolutionary algorithm applied to a musical synthesiser: https://soniccharge.com/synplant
 * Natural Selection by Dillon Bastan - Ableton Live (music software) plugin that applies an Evolutionary Algorithm to parameters: https://dillonbastan.com/store/maxforlive/index.php?product=natural-selection-bundle
-## Other
+## Environment Science
+Louis LeToumelin Blog (coworker) - Wind-modelling in python: https://louisletoumelin.github.io/
 
 
 # Non-Coding Links
