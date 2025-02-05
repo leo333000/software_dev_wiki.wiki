@@ -147,3 +147,426 @@ band_list = get_band_list("L2A")
 ```
 
 ---
+
+## Data Representation: `dataclasses`
+
+---
+
+### Before
+
+```python
+class Snippet:
+
+    def __init__(self):
+        # Creating object and setting basic internal variables
+
+        # Support info
+        self.limits = None           # Related to te original Sentinel-2 tile
+        self.x_centroid = None       # Related to te original Sentinel-2 tile
+        self.y_centroid = None       # Related to te original Sentinel-2 tile
+        self.pixel_x = None          # Related to te original Sentinel-2 tile
+        self.pixel_y = None          # Related to te original Sentinel-2 tile
+
+        # Science info
+        self.mask = None            # Binary mask of debris pixels
+        self.lat_centroid = None    # Geographical parallel coordinate of centroid of the filament
+        self.lon_centroid = None    # Geographical meridional coordinate of centroid of the filament
+        self.est_surface = None     # Estimated total surface covered by the filament in m^2
+        self.est_length = None      # Estimated length of the filament in metres
+        self.est_width = None       # Estimated corrected width of the filament in metres
+        self.vacance_ratio = None   # Percentage of continuity of the filament
+        self.bands = {}             # Spectral original information for the full section
+        self.n_pixels = None        # Number of marine debris pixels
+        self.pixel_lats = None      # Latitudes of each debris pixel
+        self.pixel_lons = None      # Longitudes of each debris pixel
+        self.wsi_c = None
+        self.mean_spectrum = {}   # Average S-2 spectra of pixels in filament
+        self.std_spectrum = {}    # Std. deviation of the reflectances pepr band from pixels in filament
+        self.flag = False         # If True, NDWI indicates the filament is probably foam.
+```
+
+---
+
+This class:
+
+1. :x: Do not provide enough type information
+2. :x: Defines default values for attributes, but they cannot be provided on construction. It must be mutated later.
+3. :x: Contains too many attributes (lack of structure)
+4. :x: Documentation is stored as inline comments
+5. :x: You don't have a pretty string representation
+
+---
+
+### After
+
+Proposal with dataclasses. It will resides in `models.py`
+
+```python
+@dataclass(frozen=True, kw_only=True)
+class SupportInfoData:
+    """Contains information related to the original Sentinel-2 tile
+
+    The `limits` attribute is a 4-uple containing yMin, xMin, yMax, xMax.
+    """
+    x_centroid: int # Mandatory
+    y_centroid: int # Mandatory
+    pixel_x: int # Mandatory
+    pixel_y: int # Mandatory
+    limits: tuple[int, int, int, int] | None = None # Optional, must provide a default value
+
+@dataclass(frozen=True, kw_only=True)
+class SnippetData:
+    """A Snippet."""
+    support_info: SupportInfoData
+    science_info: ScienceInfoData
+```
+
+---
+
+```python
+support_info = SupportInfoData(
+    pixel_x=12,
+    pixel_y=16,
+    x_centroid=4,
+    y_centroid=8,
+)
+
+assert support_info.limits == None
+
+assert str(support_info) == \
+    'SupportInfoData(x_centroid=4, y_centroid=8, pixel_x=12, pixel_y=16, limits=None)'
+```
+
+Note that the string representation is a valid Python expression to recreate the instance of the dataclass!
+This behaviour is similar to string representations of lists, dicts and sets.
+
+---
+
+## Configuration with TOML
+
+```python
+import tomli
+
+
+class YourProjectConfigurationException(Exception):
+    """Generic exception related to the project's configuration issues."""
+
+
+def load_toml(path: Path) -> dict[str, Any]:
+    with open(path, mode="rb") as fp:
+        return tomli.load(fp)
+```
+
+---## Data Representation: `dataclasses`
+
+---
+
+### Before
+
+```python
+class Snippet:
+
+    def __init__(self):
+        # Creating object and setting basic internal variables
+
+        # Support info
+        self.limits = None           # Related to te original Sentinel-2 tile
+        self.x_centroid = None       # Related to te original Sentinel-2 tile
+        self.y_centroid = None       # Related to te original Sentinel-2 tile
+        self.pixel_x = None          # Related to te original Sentinel-2 tile
+        self.pixel_y = None          # Related to te original Sentinel-2 tile
+
+        # Science info
+        self.mask = None            # Binary mask of debris pixels
+        self.lat_centroid = None    # Geographical parallel coordinate of centroid of the filament
+        self.lon_centroid = None    # Geographical meridional coordinate of centroid of the filament
+        self.est_surface = None     # Estimated total surface covered by the filament in m^2
+        self.est_length = None      # Estimated length of the filament in metres
+        self.est_width = None       # Estimated corrected width of the filament in metres
+        self.vacance_ratio = None   # Percentage of continuity of the filament
+        self.bands = {}             # Spectral original information for the full section
+        self.n_pixels = None        # Number of marine debris pixels
+        self.pixel_lats = None      # Latitudes of each debris pixel
+        self.pixel_lons = None      # Longitudes of each debris pixel
+        self.wsi_c = None
+        self.mean_spectrum = {}   # Average S-2 spectra of pixels in filament
+        self.std_spectrum = {}    # Std. deviation of the reflectances pepr band from pixels in filament
+        self.flag = False         # If True, NDWI indicates the filament is probably foam.
+```
+
+---
+
+This class:
+
+1. :x: Do not provide enough type information
+2. :x: Defines default values for attributes, but they cannot be provided on construction. It must be mutated later.
+3. :x: Contains too many attributes (lack of structure)
+4. :x: Documentation is stored as inline comments
+5. :x: You don't have a pretty string representation
+
+---
+
+### After
+
+Proposal with dataclasses. It will resides in `models.py`
+
+```python
+@dataclass(frozen=True, kw_only=True)
+class SupportInfoData:
+    """Contains information related to the original Sentinel-2 tile
+
+    The `limits` attribute is a 4-uple containing yMin, xMin, yMax, xMax.
+    """
+    x_centroid: int # Mandatory
+    y_centroid: int # Mandatory
+    pixel_x: int # Mandatory
+    pixel_y: int # Mandatory
+    limits: tuple[int, int, int, int] | None = None # Optional, must provide a default value
+
+@dataclass(frozen=True, kw_only=True)
+class SnippetData:
+    """A Snippet."""
+    support_info: SupportInfoData
+    science_info: ScienceInfoData
+```
+
+---
+
+```python
+support_info = SupportInfoData(
+    pixel_x=12,
+    pixel_y=16,
+    x_centroid=4,
+    y_centroid=8,
+)
+
+assert support_info.limits == None
+
+assert str(support_info) == \
+    'SupportInfoData(x_centroid=4, y_centroid=8, pixel_x=12, pixel_y=16, limits=None)'
+```
+
+Note that the string representation is a valid Python expression to recreate the instance of the dataclass!
+This behaviour is similar to string representations of lists, dicts and sets.
+
+---
+
+## Configuration with TOML
+
+```python
+import tomli
+
+
+class YourProjectConfigurationException(Exception):
+    """Generic exception related to the project's configuration issues."""
+
+
+def load_toml(path: Path) -> dict[str, Any]:
+    with open(path, mode="rb") as fp:
+        return tomli.load(fp)
+```
+
+---## Data Representation: `dataclasses`
+
+---
+
+### Before
+
+```python
+class Snippet:
+
+    def __init__(self):
+        # Creating object and setting basic internal variables
+
+        # Support info
+        self.limits = None           # Related to te original Sentinel-2 tile
+        self.x_centroid = None       # Related to te original Sentinel-2 tile
+        self.y_centroid = None       # Related to te original Sentinel-2 tile
+        self.pixel_x = None          # Related to te original Sentinel-2 tile
+        self.pixel_y = None          # Related to te original Sentinel-2 tile
+
+        # Science info
+        self.mask = None            # Binary mask of debris pixels
+        self.lat_centroid = None    # Geographical parallel coordinate of centroid of the filament
+        self.lon_centroid = None    # Geographical meridional coordinate of centroid of the filament
+        self.est_surface = None     # Estimated total surface covered by the filament in m^2
+        self.est_length = None      # Estimated length of the filament in metres
+        self.est_width = None       # Estimated corrected width of the filament in metres
+        self.vacance_ratio = None   # Percentage of continuity of the filament
+        self.bands = {}             # Spectral original information for the full section
+        self.n_pixels = None        # Number of marine debris pixels
+        self.pixel_lats = None      # Latitudes of each debris pixel
+        self.pixel_lons = None      # Longitudes of each debris pixel
+        self.wsi_c = None
+        self.mean_spectrum = {}   # Average S-2 spectra of pixels in filament
+        self.std_spectrum = {}    # Std. deviation of the reflectances pepr band from pixels in filament
+        self.flag = False         # If True, NDWI indicates the filament is probably foam.
+```
+
+---
+
+This class:
+
+1. :x: Do not provide enough type information
+2. :x: Defines default values for attributes, but they cannot be provided on construction. It must be mutated later.
+3. :x: Contains too many attributes (lack of structure)
+4. :x: Documentation is stored as inline comments
+5. :x: You don't have a pretty string representation
+
+---
+
+### After
+
+Proposal with dataclasses. It will resides in `models.py`
+
+```python
+@dataclass(frozen=True, kw_only=True)
+class SupportInfoData:
+    """Contains information related to the original Sentinel-2 tile
+
+    The `limits` attribute is a 4-uple containing yMin, xMin, yMax, xMax.
+    """
+    x_centroid: int # Mandatory
+    y_centroid: int # Mandatory
+    pixel_x: int # Mandatory
+    pixel_y: int # Mandatory
+    limits: tuple[int, int, int, int] | None = None # Optional, must provide a default value
+
+@dataclass(frozen=True, kw_only=True)
+class SnippetData:
+    """A Snippet."""
+    support_info: SupportInfoData
+    science_info: ScienceInfoData
+```
+
+---
+
+```python
+support_info = SupportInfoData(
+    pixel_x=12,
+    pixel_y=16,
+    x_centroid=4,
+    y_centroid=8,
+)
+
+assert support_info.limits == None
+
+assert str(support_info) == \
+    'SupportInfoData(x_centroid=4, y_centroid=8, pixel_x=12, pixel_y=16, limits=None)'
+```
+
+Note that the string representation is a valid Python expression to recreate the instance of the dataclass!
+This behaviour is similar to string representations of lists, dicts and sets.
+
+---
+
+## Configuration with TOML
+
+```python
+import tomli
+
+
+class YourProjectConfigurationException(Exception):
+    """Generic exception related to the project's configuration issues."""
+
+
+def load_toml(path: Path) -> dict[str, Any]:
+    with open(path, mode="rb") as fp:
+        return tomli.load(fp)
+```
+
+---
+
+## Data Representation: `dataclasses`
+
+---
+
+### Before
+
+```python
+class Snippet:
+
+    def __init__(self):
+        # Creating object and setting basic internal variables
+
+        # Support info
+        self.limits = None           # Related to te original Sentinel-2 tile
+        self.x_centroid = None       # Related to te original Sentinel-2 tile
+        self.y_centroid = None       # Related to te original Sentinel-2 tile
+        self.pixel_x = None          # Related to te original Sentinel-2 tile
+        self.pixel_y = None          # Related to te original Sentinel-2 tile
+
+        # Science info
+        self.mask = None            # Binary mask of debris pixels
+        self.lat_centroid = None    # Geographical parallel coordinate of centroid of the filament
+        self.lon_centroid = None    # Geographical meridional coordinate of centroid of the filament
+        self.est_surface = None     # Estimated total surface covered by the filament in m^2
+        self.est_length = None      # Estimated length of the filament in metres
+        self.est_width = None       # Estimated corrected width of the filament in metres
+        self.vacance_ratio = None   # Percentage of continuity of the filament
+        self.bands = {}             # Spectral original information for the full section
+        self.n_pixels = None        # Number of marine debris pixels
+        self.pixel_lats = None      # Latitudes of each debris pixel
+        self.pixel_lons = None      # Longitudes of each debris pixel
+        self.wsi_c = None
+        self.mean_spectrum = {}   # Average S-2 spectra of pixels in filament
+        self.std_spectrum = {}    # Std. deviation of the reflectances pepr band from pixels in filament
+        self.flag = False         # If True, NDWI indicates the filament is probably foam.
+```
+
+---
+
+This class:
+
+1. :x: Do not provide enough type information
+2. :x: Defines default values for attributes, but they cannot be provided on construction. It must be mutated later.
+3. :x: Contains too many attributes (lack of structure)
+4. :x: Documentation is stored as inline comments
+5. :x: You don't have a pretty string representation
+
+---
+
+### After
+
+Proposal with dataclasses. It will resides in `models.py`
+
+```python
+@dataclass(frozen=True, kw_only=True)
+class SupportInfoData:
+    """Contains information related to the original Sentinel-2 tile
+
+    The `limits` attribute is a 4-uple containing yMin, xMin, yMax, xMax.
+    """
+    x_centroid: int # Mandatory
+    y_centroid: int # Mandatory
+    pixel_x: int # Mandatory
+    pixel_y: int # Mandatory
+    limits: tuple[int, int, int, int] | None = None # Optional, must provide a default value
+
+@dataclass(frozen=True, kw_only=True)
+class SnippetData:
+    """A Snippet."""
+    support_info: SupportInfoData
+    science_info: ScienceInfoData
+```
+
+---
+
+```python
+support_info = SupportInfoData(
+    pixel_x=12,
+    pixel_y=16,
+    x_centroid=4,
+    y_centroid=8,
+)
+
+assert support_info.limits == None
+
+assert str(support_info) == \
+    'SupportInfoData(x_centroid=4, y_centroid=8, pixel_x=12, pixel_y=16, limits=None)'
+```
+
+Note that the string representation is a valid Python expression to recreate the instance of the dataclass!
+This behaviour is similar to string representations of lists, dicts and sets.
+
+---
