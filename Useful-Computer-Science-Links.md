@@ -25,6 +25,7 @@ These links point to high level information in the field of computer science. Th
 
 #### Tools
 * UnitTest.mock - for forcing outputs of functions in tests: https://docs.python.org/3/library/unittest.mock.html
+* Click - command-line interface in python: https://click.palletsprojects.com
 
 ## Projects
 ### Machine learning
