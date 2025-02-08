@@ -56,3 +56,8 @@ Louis LeToumelin Blog (coworker) - Wind-modelling in python: https://louisletoum
 * The Last Question - Isaac Asimov: https://users.ece.cmu.edu/~gamvrosi/thelastq.html
 * I Have No Mouth and I Must Scream - Harlan Ellison
 * The Egg - Andy Weir: https://www.galactanet.com/oneoff/theegg_mod.html
+
+## Academia: Research papers and journals
+### Music
+* FM synthesis overview: https://www.sfu.ca/~truax/fmtut.html
+* Convolution Theoretical overview: https://www.sfu.ca/~truax/conv.html
