@@ -22,3 +22,9 @@ fix merge with merge editor (like vscode)
 `$ git merge` or `$ git merge --abort`
 
 
+## Managing remotes
+Useful for pushing files to multiple locations
+
+view remotes `$ git remote -v`
+
+add remote `git remote add <remote-name> <remote-url>`
