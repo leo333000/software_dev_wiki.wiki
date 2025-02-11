@@ -1,3 +1,5 @@
+# Wrtting an issue
+
 Hello,
 I would suggest that we use the same philosophy of xarray contributors when having a question where describing it using natural language is more difficult that giving a code example
 Example :  https://github.com/pydata/xarray/issues/8583
@@ -7,3 +9,5 @@ They use the Minimal Complete Verifiable Example "philosophy":
 * Verifiable example — the example copy & pastes into an IPython prompt returning the result
 
 In this case you can try to create a minimal code sample easily copy pastable and producing your issue. Maybe even create an issue on sentinelutils for instance so we can discuss it, because surely your issue will be encountered by others too!
+
+_Message from Etienne Schalk, Xarray contributor and coworker_
