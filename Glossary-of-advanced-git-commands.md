@@ -9,3 +9,16 @@ Basic commands, such as `git add` `git commit -m`.., will not be covered in this
 
 `$ git checkout -b <tag> ` -> get list of possible tags
 
+
+## Merging tutorial
+It usually starts with a git pull, or any other command that may trigger a merge
+
+`$ git pull origin develop`
+
+fix merge with merge editor (like vscode)
+
+`$ git add` and `$ git commit` new changes
+
+`$ git merge` or `$ git merge --abort`
+
+
