@@ -22,7 +22,7 @@
 `!sphinx-build docs built_docs`
 
 
-## efficiently install dependancies
+## efficiently install dependancies gbaty
 
 to install all dependancies at once, `!pip install .[dev]` or use `[tests]` for testing dependancies , and `[docs]` for documentation plugins
 
@@ -41,5 +41,6 @@ remember to add .pre-commit-config.yaml
 `pip install -e <package>`
 
 
-## ESchalk python tips and tricks
-[ESchalk tips and tricks link]
+## jupyter notebook
+
+convert notebook to markdown: `$ jupyter nbconvert <my_nb.ipynb> --to markdown --output <my_nb.md>`
