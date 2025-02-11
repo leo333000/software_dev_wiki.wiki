@@ -27,4 +27,4 @@ Useful for pushing files to multiple locations
 
 view remotes `$ git remote -v`
 
-add remote `git remote add <remote-name> <remote-url>`
+add remote `$ git remote add <remote-name> <remote-url>`
