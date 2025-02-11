@@ -1,6 +1,8 @@
 # Useful Computer Science Links
 These links point to high level information in the field of computer science. These can range from AI blogs to good coding practices, from python tutorials to design philosophies of niche programming languages. The key word here is QUANTITY, anything that has been useful or intrigued me in the past. Nonetheless, QUALITY, which to me is shown through high level information neatly explained, will also be essential here.
-
+## Coding Practices
+### Issueing and Markdown
+* markdown syntax guide: https://www.markdownguide.org/extended-syntax/#syntax-highlighting
 ## Algorithmic & Programming Paradigms
 ### Physics-informed Machine Learning
 * Physics-informed Machine Learning YouTube channel - Steve Brunton: https://www.youtube.com/@Eigensteve
@@ -35,9 +37,9 @@ These links point to high level information in the field of computer science. Th
 ### Evolutionary Algorithm projects
 * SynPlant - evolutionary algorithm applied to a musical synthesiser: https://soniccharge.com/synplant
 * Natural Selection by Dillon Bastan - Ableton Live (music software) plugin that applies an Evolutionary Algorithm to parameters: https://dillonbastan.com/store/maxforlive/index.php?product=natural-selection-bundle
-## Environment Science
-Louis LeToumelin Blog (coworker) - Wind-modelling in python: https://louisletoumelin.github.io/
 
+## Environment Science
+* Louis LeToumelin Blog (coworker) - Wind-modelling in python: https://louisletoumelin.github.io/
 
 # Non-Coding Links
 
