@@ -38,3 +38,4 @@ remember to add .pre-commit-config.yaml
 `pip install -e <package>`
 
 ## ESchalk python tips and tricks
+[ESchalk tips and tricks link]
