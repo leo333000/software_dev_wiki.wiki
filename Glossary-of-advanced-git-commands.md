@@ -1,4 +1,11 @@
-Basic commands, such as `git add` `git commit -m`.., will not be covered in this documents, as they are used so often and become muscle memory. Meanwhile, the less frequently used, git commands that often satisfy a niche should be written in this glossary, and saved for future use.
+## A classic git push
+`$ git add xxxx/xxxxx/xxx`-> to add a specific file to the commit or `$ git add .` -> to add all files to commit
+
+`$ git commit -m "commit message"`-> naming the commit for future reference
+
+fix errors in CI/CD pipeline if there are some
+
+`$ git push` -> pushes the commit, if it passes CI/CD 
 
 ## Tagging
 `$ git fetch --tags` or `$ git pull` -> retrieve tags from remote
