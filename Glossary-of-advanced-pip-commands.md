@@ -44,3 +44,20 @@ remember to add .pre-commit-config.yaml
 ## jupyter notebook
 
 convert notebook to markdown: `$ jupyter nbconvert <my_nb.ipynb> --to markdown --output <my_nb.md>`
+
+
+## versioning packages in pyproject.toml
+
+Hi,
+A quick note: if you're adding dependencies that are only used for notebooks or documentation, please remember to put these dependencies in subgroups in the pyproject file, like this:
+
+`notebook = ["eopf[notebook] >= xxx", "dep1", "dep2", ...]`
+
+`doc = ["eopf[doc] >= 1.0.1"]`
+
+Instead of including them in the main dependencies of the processor.
+
+Those who will deploy the processors on computing clusters thank you in advance.
+
+Cheers
+_Message from Guillaume Baty (translated from french), coworker_
