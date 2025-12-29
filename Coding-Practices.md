@@ -12,7 +12,7 @@ In this case you can try to create a minimal code sample easily copy pastable an
 
 _Message from Etienne Schalk, Xarray contributor and coworker_
 
-## installing packages in subgroups
+## installing packages in subgroups with python
 
 Hi,
 A quick note: if you're adding dependencies that are only used for notebooks or documentation, please remember to put these dependencies in subgroups in the pyproject file, like this:
